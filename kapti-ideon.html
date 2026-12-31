@@ -154671,14 +154671,18 @@ The @mediabunny/mp3-encoder extension package provides support for encoding MP3.
     const [x0, y0, x1, y1] = area;
     let sharp = 0;
     const search = (value, p, direction, a, b, total2) => {
+      const border = (pos) => {
+        let strong = 0;
+        for (let i = a; i < b; i += 1) if (Math.abs(value(pos + 2, i) - value(pos - 2, i)) > 25) strong += 1;
+        return strong / (b - a) > 0.6;
+      };
       for (let k = Math.trunc(-0.015 * total2); k < Math.trunc(0.17 * total2); k += 1) {
         const pos = p + direction * k;
         if (pos <= 2 || pos >= total2 - 3) return sharp += 1, direction < 0 ? 0 : total2;
-        let strong = 0;
-        for (let i = a; i < b; i += 1) if (Math.abs(value(pos + 2, i) - value(pos - 2, i)) > 25) strong += 1;
-        if (strong / (b - a) > 0.6) return sharp += 1, pos - direction;
+        if (border(pos)) return sharp += 1, pos - direction;
       }
-      return Math.min(total2, Math.max(0, p + direction * Math.trunc(0.015 * total2)));
+      for (let pos = p + direction * Math.trunc(0.17 * total2); pos > 2 && pos < total2 - 3; pos += direction) if (border(pos)) return pos - direction;
+      return direction < 0 ? 0 : total2;
     };
     const column = (x, y) => M[y * W + x];
     const row = (y, x) => M[y * W + x];

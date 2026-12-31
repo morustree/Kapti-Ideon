@@ -18,6 +18,18 @@ Kapti Ideon is a free app that runs in your browser and uses Google's AI to turn
 | English | In the language spoken in the recording | In English |
 | Portuguese | In Portuguese | In Portuguese |
 
+### The app in pictures
+
+[![How Kapti Ideon works](images/en/1-how-it-works.png)](images/en/1-how-it-works.png)
+
+| 1. Load the files and read the terms | 2. Follow the progress |
+|---|---|
+| [![1. Load the files and read the terms](images/en/2-start.png)](images/en/2-start.png) | [![2. Follow the progress](images/en/3-progress.png)](images/en/3-progress.png) |
+| **3. Check and download the result** | **4. Files you receive** |
+| [![3. Check and download the result](images/en/4-result.png)](images/en/4-result.png) | [![4. Files you receive](images/en/5-files.png)](images/en/5-files.png) |
+
+*Click an image to enlarge it. The recording, the people and the texts are fictitious, and the AI answers, times and token counts are simulated.*
+
 **Contents:** [1. What to install](#1-what-to-install) · [2. How to use it](#2-how-to-use-it) · [3. Inputs](#3-inputs) · [4. Outputs](#4-outputs) · [5. What happens to your data](#5-what-happens-to-your-data) · [6. Your API key](#6-your-api-key) · [7. How the system works](#7-how-the-system-works) · [8. Quotas, errors and interruptions](#8-quotas-errors-and-interruptions) · [9. Limitations and restrictions](#9-limitations-and-restrictions) · [10. Disclaimer](#10-disclaimer) · [11. Measured performance](#11-measured-performance) · [12. Licenses](#12-licenses)
 
 ---
@@ -91,7 +103,7 @@ You must load at least the recording or the transcription. What the app does dep
 | `<name>_Transcricao.txt` | Transcription with times, speaker names and a description of each screen |
 | `<name>_Resumo_IA.pdf` | Summary with insights and figures, saved through the browser's print window |
 
-The file names are in Portuguese in both languages. The two files are always downloaded together, at the end. The TXT can also be downloaded on its own while the summary is not ready. The time, tokens and model of each stage appear in a table on the screen.
+The file names, the first line of the TXT and the word "TELA" ("screen") in it are in Portuguese in both languages. The two files are always downloaded together, at the end. The TXT can also be downloaded on its own while the summary is not ready. The time, tokens and model of each stage appear in a table on the screen.
 
 The summary includes only the sections that have content: metadata, pending items, overview table, visual explanations, line of reasoning, questions, concepts, case studies, review questions, synthesis, AI insights, checklist and sources. In it:
 
@@ -325,6 +337,18 @@ O Kapti Ideon é um aplicativo gratuito que roda no navegador e usa a IA do Goog
 |---|---|---|
 | Português | Em português | Em português |
 | Inglês | No idioma falado na gravação | Em inglês |
+
+### O app em imagens
+
+[![Como o Kapti Ideon funciona](images/pt-BR/1-how-it-works.png)](images/pt-BR/1-how-it-works.png)
+
+| 1. Carregue os arquivos e leia os termos | 2. Acompanhe o andamento |
+|---|---|
+| [![1. Carregue os arquivos e leia os termos](images/pt-BR/2-start.png)](images/pt-BR/2-start.png) | [![2. Acompanhe o andamento](images/pt-BR/3-progress.png)](images/pt-BR/3-progress.png) |
+| **3. Confira e baixe o resultado** | **4. Arquivos que você recebe** |
+| [![3. Confira e baixe o resultado](images/pt-BR/4-result.png)](images/pt-BR/4-result.png) | [![4. Arquivos que você recebe](images/pt-BR/5-files.png)](images/pt-BR/5-files.png) |
+
+*Clique em uma imagem para ampliá-la. A gravação, as pessoas e os textos são fictícios, e as respostas da IA, os tempos e os tokens são simulados.*
 
 **Conteúdo:** [1. O que instalar](#1-o-que-instalar) · [2. Como usar](#2-como-usar) · [3. Entradas](#3-entradas) · [4. Saídas](#4-saídas) · [5. O que é feito com os dados](#5-o-que-é-feito-com-os-dados) · [6. Sua chave de API](#6-sua-chave-de-api) · [7. Como o sistema funciona](#7-como-o-sistema-funciona) · [8. Cotas, erros e interrupções](#8-cotas-erros-e-interrupções) · [9. Limitações e restrições](#9-limitações-e-restrições) · [10. Isenção de responsabilidade](#10-isenção-de-responsabilidade) · [11. Desempenho medido](#11-desempenho-medido) · [12. Licenças](#12-licenças)
 
